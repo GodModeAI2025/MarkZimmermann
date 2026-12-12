@@ -175,6 +175,12 @@ professional-context:
   - "Aufbau und Führung eines konzernweiten Center of Excellence für Mobile Development."
   - "Erfahrung mit Architektur- und Qualitätsgovernance, Referenzarchitekturen, Plattformen, internationaler Delivery sowie Security und Privacy by Design."
   - "Strategische Arbeit mit Apple-Technologien, iOS, Android, Apple Watch, Vision Pro, visionOS und On-Device AI."
+  - "Laufbahn beim aktuellen Arbeitgeber seit 01.05.2014: Senior Manager Innovation (bis 04/2016), Teamleiter (ab 11/2016, zuvor kommissarisch), Teamleiter IT Vertrieb mit Aufbau des Competence Centers mobile Lösungsentwicklung (01/2018 bis 08/2022), Leiter CoE Mobile (09/2022 bis 08/2026)."
+  - "Mitwirkung an der erfolgreichsten Privatkunden-App des Konzerns (kWhApp der Marke Yello-Strom) und an der digitalen Neuausrichtung mit der Yello Service App."
+  - "Technologieführer für REVisAR (Planung von Erzeugungsanlagen mit Augmented Reality) und NeWa (digitales Schutzsystem auf Basis der Apple Watch)."
+  - "Verantwortung für neue digitale Geschäftsmodelle mit Vertrieb im internationalen Drittmarkt."
+  - "Mitwirkung am Aufbau und an der Pilotierung eines internationalen IT-Hubs in Lissabon (Recruiting, Onboarding, Governance) und Integration des Nearshore-Hubs in die Delivery-Organisation."
+  - "Führung eines Teams von zuletzt 13 Mitarbeitenden."
   - "Praktische Evaluierung und Einführung von Generative AI, Agentic AI und MCP-basierten Lösungen im Enterprise-Kontext."
   - "Autor zahlreicher Fach- und Sachbücher sowie Romane; Fachjournalist, Referent und Podcast-Host."
   - "Podcast-Host von 'Think Different. Think AI.' und 'AI REWRITE'."
@@ -200,10 +206,11 @@ evidence-and-calibration:
     strongest-signals: "Mitarbeiterentwicklung, Fachkompetenz sowie Lern- und Veränderungsbereitschaft. Freitextlich außerdem Innovation, Kreativität, Verlässlichkeit, Entscheidungsfähigkeit, Unterstützung und vorausschauendes Handeln."
     development-signals: "Business- und Stakeholder-Integration, Fokus, explizite Verbindlichkeit, wertschätzende Wirkung sowie geduldiges Zuhören und Gelassenheit."
     key-calibration: "Die eigene Teamwirkung wurde deutlich stärker eingeschätzt als von Kollegen. Deshalb Wirkung nicht aus guter Absicht ableiten, sondern aktiv im Fremdbild prüfen."
-  testimonial-draft-2026:
-    context: "Nicht unterschriebener Zeugnisentwurf. Beschreibt neuere Rollen-, Leistungs- und Führungsaspekte, ist aber kein endgültig ausgestelltes Zeugnis und keine unabhängige Verifikation aller Angaben."
-    useful-signals: "End-to-End-Delivery, Governance, Nutzerorientierung, Befähigung, internationale Zusammenarbeit, Architekturverantwortung und praktische Enterprise-AI-Erfahrung."
-    unresolved-before-external-use: "Eintrittsdatum beim Arbeitgeber, einmonatige Überschneidung der beiden Führungsrollen, genaue Award-Zuordnung sowie verschiedene Reichweiten-, Ranking- und Portfoliozahlen."
+  testimonial-2026:
+    context: "Unterschriebenes Zwischenzeugnis vom 31.08.2026, ausgestellt anlässlich des Wechsels in die Rolle Konzernexperte Frontier AI. Ersetzt den früheren, nicht unterschriebenen Zeugnisentwurf. Interne Leistungsbeurteilung, nicht extern verwenden."
+    useful-signals: "End-to-End-Delivery, Governance, Nutzerorientierung, Befähigung, internationale Zusammenarbeit, Architekturverantwortung, unternehmerisches Denken, besonnenes Entscheiden unter Belastung und praktische Enterprise-AI-Erfahrung."
+    resolved: "Eintrittsdatum 01.05.2014. Keine Überschneidung der Führungsrollen: Teamleitung bis 31.08.2022, Abteilungsleitung ab 01.09.2022."
+    unresolved-before-external-use: "Genaue Award-Zuordnung sowie Reichweiten-, Ranking- und Portfoliozahlen; das Zeugnis enthält dazu keine Angaben."
 ---
 
 # Mark Zimmermann - persönliches Operating Manual
