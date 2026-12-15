@@ -24,21 +24,24 @@ Mark Zimmermann
 
 ---
 
-## Haftungsausschluss
+## Haftung und Urheberrecht
 
 ### Haftung für Inhalte
 
-Die Inhalte dieser Seite wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte kann jedoch keine Gewähr übernommen werden.
+Ich erstelle die Inhalte dieser Seite mit Sorgfalt. Sie können dennoch Fehler enthalten oder veraltet sein. Für meine Haftung gelten die gesetzlichen Vorschriften.
 
 ### Haftung für Links
 
-Diese Seite enthält Links zu externen Websites Dritter, auf deren Inhalte kein Einfluss besteht. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich.
+Für die Inhalte externer Seiten sind deren Betreiber verantwortlich. Wenn mir eine Rechtsverletzung bekannt wird, prüfe ich den Hinweis und entferne bei Bedarf den Link.
 
 ### Urheberrecht
 
-Die durch den Seitenbetreiber erstellten Inhalte und Werke auf dieser Seite unterliegen dem deutschen Urheberrecht. Sofern nicht anders gekennzeichnet, stehen die Inhalte dieses Repositories unter der im Repository angegebenen Lizenz.
+Für den eigenen Quellcode dieser Website gilt die MIT-Lizenz. Für die übrigen Inhalte gelten das Urheberrecht und die jeweils angegebenen Nutzungsrechte.
 
 ### GitHub-Repositories
-Sämtliche GitHub-Repositories unter meinem Account werden privat, ohne kommerzielle Hintergedanken und ausschließlich für die Community erstellt und betrieben. Die bereitgestellten Inhalte, Quelltexte und Materialien dienen dem freien Wissensaustausch und der gemeinsamen Weiterentwicklung.
 
-Ich übernehme keinerlei Haftung oder Verantwortung für den Einsatz, die Nutzung oder die Weiterverwendung der in meinen Repositories enthaltenen Inhalte. Die Nutzung erfolgt auf eigene Gefahr und eigenes Risiko. Insbesondere wird keine Gewähr für die Fehlerfreiheit, Funktionsfähigkeit, Aktualität oder Eignung für einen bestimmten Zweck übernommen.
+Meine eigenen GitHub-Projekte sind private Forschungs- und Schulungsprojekte. Ich veröffentliche sie, damit andere die Ansätze nachvollziehen, ausprobieren und weiterentwickeln können.
+
+Für jedes Projekt gelten die im jeweiligen Repository angegebenen Lizenzen. Für Modelle, Daten, Inhalte und Software Dritter können eigene Bedingungen gelten.
+
+Bitte prüfe vor dem Einsatz, ob das Projekt für deinen Zweck geeignet ist. Die zwingende gesetzliche Haftung bleibt unberührt.
