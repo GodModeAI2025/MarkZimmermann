@@ -8,6 +8,11 @@ Impressum und Informationen zu den hier verlinkten GitHub-Projekten.
 
 Privates Forschungs- und Schulungsprojekt. Für den eigenen Quellcode dieser Website gilt die [MIT-Lizenz](LICENSE). Jedes verlinkte Projekt nennt seine eigenen Lizenzbedingungen.
 
+GitHub Pages liefert die Schriften als lokale WOFF2-Dateien aus dem Verzeichnis `fonts/` aus. Beide stammen von Fontsource (Version 5.3.1, Latin) und stehen unter der SIL Open Font License 1.1.
+
+- [DM Sans](https://www.npmjs.com/package/@fontsource-variable/dm-sans/v/5.3.1) mit variabler Strichstärke · [Lizenz](fonts/dm-sans-OFL.txt)
+- [DM Serif Display](https://www.npmjs.com/package/@fontsource/dm-serif-display/v/5.3.1) in Regular · [Lizenz](fonts/dm-serif-display-OFL.txt)
+
 ## Nutzung und Haftung
 
 Mit der Veröffentlichung meiner Beiträge übernehme ich **keine Garantie** für Fehlerfreiheit, Sicherheit oder Eignung für einen bestimmten Zweck. Ich verpflichte mich damit auch nicht zu Support, Wartung oder Updates.

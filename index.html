@@ -4,9 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Impressum – Mark Zimmermann</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'">
     <style>
+        @font-face {
+            font-family: 'DM Sans';
+            src: url('./fonts/dm-sans-latin-wght-normal.woff2') format('woff2');
+            font-weight: 100 1000;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: 'DM Serif Display';
+            src: url('./fonts/dm-serif-display-latin-400-normal.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
         *, *::before, *::after {
             margin: 0;
             padding: 0;
@@ -183,6 +196,11 @@
             <div class="disclaimer-item">
                 <h3>Urheberrecht</h3>
                 <p>Für den eigenen Quellcode dieser Website gilt die MIT-Lizenz. Für die übrigen Inhalte gelten das Urheberrecht und die jeweils angegebenen Nutzungsrechte.</p>
+            </div>
+            <div class="disclaimer-item">
+                <h3>Schriften und Datenschutz</h3>
+                <p>GitHub Pages liefert die Schriften zusammen mit diesem Impressum aus. Dein Browser stellt dafür keine Verbindung zu Google Fonts her. Für beide Schriften gilt die SIL Open Font License 1.1.</p>
+                <p><a href="./fonts/dm-sans-OFL.txt">Lizenz für DM Sans</a> · <a href="./fonts/dm-serif-display-OFL.txt">Lizenz für DM Serif Display</a></p>
             </div>
         </div>
         <footer>
